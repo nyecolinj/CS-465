@@ -55,6 +55,7 @@ process.kill(process.pid, 'SIGUSR2');
  });
   // Make initial connection to DB
    connect(); 
+  
    // Import Mongoose schema
    require('./travlr'); 
    module.exports = mongoose;
