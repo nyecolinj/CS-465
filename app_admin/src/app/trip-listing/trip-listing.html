@@ -1,5 +1,7 @@
 <div class="container mt-4">
-  <button (click)="addTrip()" class="btn btn-info mb-4">Add Trip</button>
+  <div *ngIf="isLoggedIn()">
+    <button (click)="addTrip()" class="btn btn-info mb-4">Add Trip</button>
+  </div>
 
   <div class="row" *ngIf="trips && trips.length > 0; else noTrips">
     <div class="col-md-4 mb-4" *ngFor="let trip of trips">

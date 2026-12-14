@@ -1,5 +1,7 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { TripListing } from './trip-listing';
+import { Authentication } from '../services/authentication';
+
 
 describe('TripListing', () => {
   let component: TripListing;
